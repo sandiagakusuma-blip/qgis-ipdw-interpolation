@@ -12,7 +12,7 @@ email=sandiaga.kusuma@gmail.com
 about=This QGIS plugin is developed using the IPDW Python library by its original author, available at wrightky/ipdw. The plugin integrates Inverse Path Distance Weighting (IPDW) interpolation into QGIS, providing a GIS workflow for interpolating spatial measurements while accounting for barriers such as islands and coastlines.
 
 tracker=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation
-repository=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation
+repository=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation/issues
 # End of mandatory metadata
 
 # Recommended items:
