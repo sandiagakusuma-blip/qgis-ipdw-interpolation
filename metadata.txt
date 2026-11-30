@@ -6,8 +6,8 @@ description=Inverse Path Distance Weighting interpolation with obstacle/barrier 
 version=0.1
 author=Sandiaga Kusuma/BlueArc Global
 email=sandiaga.kusuma@gmail.com
-about=IPDW interpolation plugin for QGIS, based on the ipdw Python package developed by Kyle Wright (MIT License). This plugin is distributed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
-license=GPL-3.0-or-later
+about=IPDW interpolation plugin for QGIS, based on the ipdw Python package developed by Kyle Wright (MIT License). This plugin is distributed under the MIT License.
+license=MIT License
 tracker=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation
 repository=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation/issues
 # End of mandatory metadata
