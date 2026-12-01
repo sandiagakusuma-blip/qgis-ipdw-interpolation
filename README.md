@@ -21,12 +21,13 @@ Stachelek, J., & Madden, C. J. (2015). Application of inverse path distance weig
 2. **Nearest Points (n_nearest)**: Defines the maximum number of nearest survey points used to calculate the interpolated value at each output cell.
 3. **Power (p)** : Controls how strongly the influence of each survey point decreases with increasing path distance.
 
+# Installation
+The plugin has been submitted to the official QGIS Plugin Repository and is currently awaiting review. But you can still download and install The Plugin as zip in QGIS 3.44.
+
 # QGIS Compatibility
 Tested and work fine on QGIS Long Term Release 3.44
 
 # Test and Comparison to QGIS built-in IDW
 Based on the CTD water quality monitoring data collected around Tidung Island water, Jakarta, Indonesia, we compared sea surface temperature (SST) interpolation results generated using the built-in IDW interpolation tool in QGIS and the IPDW plugin. Both interpolation methods were performed using a 10-meter grid cell size and a power parameter of 4.
 The results indicate that the IPDW interpolation better represents the spatial influence of the island as a physical barrier. Specifically, observation points located on one side of the island do not influence the interpolated values on the opposite side. This produces a more spatially realistic representation of sea surface temperature distribution by accounting for the presence of land barriers.
-
-
 <img width="3507" height="2480" alt="Layout 1" src="https://github.com/user-attachments/assets/d897c8b0-22ad-4618-97e8-e9b944e83c6b" />
