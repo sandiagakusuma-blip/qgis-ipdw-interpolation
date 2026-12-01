@@ -3,7 +3,7 @@
 name=IPDW_Interpolation
 qgisMinimumVersion=3.44
 description=Inverse Path Distance Weighting interpolation with obstacle/barrier aware support. 
-version=0.1
+version=0.2
 author=Sandiaga Kusuma BlueArc Global
 email=sandiaga.kusuma@gmail.com
 about=An Inverse Path Distance Weighting (IPDW) interpolation plugin for QGIS, adapted from the Python package developed by Kyle Wright and distributed under the MIT License. This modified version uses an 8-connected Dijkstra shortest-path algorithm instead of the Fast Marching Method (FMM) to calculate distances while avoiding barriers. This approach removes the need for external compiled dependencies, making the plugin lightweight and easier to install in standard QGIS environments.Distributed under the MIT License.
