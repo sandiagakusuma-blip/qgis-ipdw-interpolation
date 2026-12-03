@@ -8,8 +8,8 @@ author=Sandiaga Kusuma BlueArc Global
 email=sandiaga.kusuma@gmail.com
 about=An Inverse Path Distance Weighting (IPDW) interpolation plugin for QGIS, adapted from the Python package developed by Kyle Wright and distributed under the MIT License. This modified version uses an 8-connected Dijkstra shortest-path algorithm instead of the Fast Marching Method (FMM) to calculate distances while avoiding barriers. This approach removes the need for external compiled dependencies, making the plugin lightweight and easier to install in standard QGIS environments.Distributed under the MIT License.
 license=MIT License
-tracker=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation
-repository=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation/issues
+tracker=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation/issues
+repository=https://github.com/sandiagakusuma-blip/qgis-ipdw-interpolation
 # End of mandatory metadata
 
 hasProcessingProvider=no
